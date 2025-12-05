@@ -51,14 +51,7 @@ Tools and libraries that extend the functionality of React Router.
 ### File-Based Routing
 *Tools that generate routes based on your file structure, similar to Next.js or Nuxt.*
 
-*   [Generouted](https://github.com/h_arry/generouted) - Generated file-based routing for React Router v6+ (and others). Supports layouts, loaders, and actions.
 *   [Vite Plugin Pages](https://github.com/hannoeru/vite-plugin-pages) - File system based routing for Vite, compatible with React Router.
-
-### Type Safety
-
-*   **[React Router v7 Type Safety](https://reactrouter.com/start/framework/type-safety)** - v7 includes first-class type safety for params, loader data, and actions via `typegen`.
-*   [typesafe-routes](https://github.com/krrishch/typesafe-routes) - An opinionated library to generate type-safe routes, preventing broken links and invalid parameters.
-*   [routes-gen](https://github.com/sandiiarov/routes-gen) - Route path generator for React Router v6 to ensure TypeScript safety.
 
 ### Hooks & Utilities
 
