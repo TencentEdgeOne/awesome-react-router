@@ -77,9 +77,9 @@ Tools and libraries that extend the functionality of React Router.
 *Deploy React Router v7 applications to various hosting platforms with SSR support.*
 
 *   **[Vercel](https://vercel.com/docs/frameworks/frontend/react-router)** - Deploy to Vercel with edge functions and serverless support.
+*   **[EdgeOne Pages](https://pages.edgeone.ai/document/framework-react-router)** - Tencent's edge computing platform for deploying React Router apps globally with low latency.
 *   **[Netlify](https://docs.netlify.com/build/frameworks/framework-setup-guides/react-router/)** - Adapter for Netlify with edge functions and serverless deployment.
 *   **[Cloudflare Pages](https://developers.cloudflare.com/workers/framework-guides/web-apps/react-router/)** - Deploy to Cloudflare Pages with Workers integration for edge computing.
-*   **[EdgeOne Pages](https://pages.edgeone.ai/document/framework-react-router)** - Tencent's edge computing platform for deploying React Router apps globally with low latency.
 
 ## Advanced Topics
 
