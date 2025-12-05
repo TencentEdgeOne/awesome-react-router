@@ -11,7 +11,6 @@ React Router is the standard routing library for React. The latest version, **v7
 - [Getting Started](#getting-started)
 - [Ecosystem & Libraries](#ecosystem--libraries)
   - [File-Based Routing](#file-based-routing)
-  - [Type Safety](#type-safety)
   - [Hooks & Utilities](#hooks--utilities)
   - [UI Components](#ui-components)
   - [Integration](#integration)
@@ -81,7 +80,6 @@ Tools and libraries that extend the functionality of React Router.
 *   **[Netlify](https://docs.netlify.com/build/frameworks/framework-setup-guides/react-router/)** - Adapter for Netlify with edge functions and serverless deployment.
 *   **[Cloudflare Pages](https://developers.cloudflare.com/workers/framework-guides/web-apps/react-router/)** - Deploy to Cloudflare Pages with Workers integration for edge computing.
 *   **[EdgeOne Pages](https://pages.edgeone.ai/document/framework-react-router)** - Tencent's edge computing platform for deploying React Router apps globally with low latency.
-*   [Node.js](https://reactrouter.com/start/deploying/node) - Deploy to any Node.js hosting environment (AWS, DigitalOcean, etc.).
 
 ## Advanced Topics
 
@@ -97,7 +95,6 @@ Tools and libraries that extend the functionality of React Router.
 *   [react-router-guards](https://www.npmjs.com/package/react-router-guards) - Declarative route guards for auth, role-based access, etc.
 *   [react-router-auth](https://www.npmjs.com/package/react-router-auth) - Protect routes with authentication checks.
 *   [clerk-react-router](https://clerk.com/docs/quickstarts/react-router) - Clerk's auth integration for React Router (user management, SSO).
-*   [auth0-react](https://auth0.com/docs/libraries/auth0-react) - Auth0 integration for protected routes in React Router.
 *   [next-auth](https://next-auth.js.org/) - Authentication library that works with React Router (and Next.js).
 
 ### Testing
@@ -112,8 +109,7 @@ Tools and libraries that extend the functionality of React Router.
 
 ### Tutorials & Articles
 
-*   [Protected Routes in React Router v6](https://www.robinwieruch.de/react-router-private-routes/) - A comprehensive guide by Robin Wieruch on handling authentication and private routes.
-*   [Handling 404 Pages](https://ui.dev/react-router-v6-404) - How to create catch-all routes for "Not Found" pages in v6.
+*   [A complete guide to routing in React](https://hygraph.com/blog/routing-in-react/) - Learn how to perform routing in React using React router, as well as the various aspects of routing and how React router handles them.
 *   [Understanding the Data Router](https://remix.run/blog/react-router-v64) - An essential read by the Remix team explaining *why* v6.4 introduced Loaders and Actions.
 
 ### Videos & Talks
