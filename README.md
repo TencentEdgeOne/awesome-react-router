@@ -41,7 +41,6 @@ React Router is the standard routing library for React. The latest version, **v7
 ## Getting Started
 
 *   [Official Tutorial](https://reactrouter.com/start/modes) - The best place to start. Builds a "Contacts" app using the modern Data Router APIs.
-*   [W3Schools React Router](https://www.w3schools.com/react/react_router.asp) - A simple, step-by-step introduction for absolute beginners.
 
 ## Ecosystem & Libraries
 
