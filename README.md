@@ -109,6 +109,7 @@ Tools and libraries that extend the functionality of React Router.
 ### Tutorials & Articles
 
 *   [A complete guide to routing in React](https://hygraph.com/blog/routing-in-react/) - Learn how to perform routing in React using React router, as well as the various aspects of routing and how React router handles them.
+*   [How to convert a Framer site to React Router framework mode](https://deframer.co/blog/convert-a-framer-site-to-react-router) - Walks through route modules, page metadata and prerendering when migrating a published Framer site with Deframer.
 *   [Understanding the Data Router](https://remix.run/blog/react-router-v64) - An essential read by the Remix team explaining *why* v6.4 introduced Loaders and Actions.
 
 ### Videos & Talks
